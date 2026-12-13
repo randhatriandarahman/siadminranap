@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Si Admin Rawat Inap</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="hud">
+    <h1>Si Admin Rawat Inap</h1>
+    <div class="stats">
+      <span>Skor <b id="score">0</b></span>
+      <span>Level <b id="level">1</b></span>
+      <span>Kombo <b id="combo">0</b></span>
+      <span id="hearts" aria-label="Nyawa"></span>
+      <button id="mute" class="icon" title="Suara">🔊</button>
+    </div>
+  </header>
+
+  <section class="queue">
+    <h2>Antrean loket</h2>
+    <div id="queue" class="tickets"></div>
+  </section>
+
+  <main class="desk">
+    <div id="card" class="card"></div>
+    <div id="panel" class="panel"></div>
+  </main>
+
+  <section class="rooms">
+    <h2>Ketersediaan kamar</h2>
+    <div id="rooms" class="room-grid"></div>
+  </section>
+
+  <div id="toast" class="toast" role="status"></div>
+</div>
+
+<div id="overlay" class="overlay">
+  <div class="modal">
+    <h2 id="ovTitle">Si Admin Rawat Inap</h2>
+    <p id="ovText">Keluarga pasien dari IGD datang ke loket. Periksa berkas, pilih kelas kamar, lalu scan sidik jari khusus pasien BPJS. Pasien umum tidak perlu scan.</p>
+    <p id="ovBest"></p>
+    <button id="start" class="btn primary">Mulai shift</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
